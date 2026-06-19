@@ -3,6 +3,7 @@
   "subtitle": "Data Structures and Algorithms",
   "displayOrder": [
     "sdd_test",
+    "sdd_grile_june_2026",
     "fromForms",
     "grile1",
     "grile2",
@@ -31,6 +32,23 @@
         30,
         50,
         74,
+        "all"
+      ],
+      "defaultCount": 30
+    },
+    "sdd_grile_june_2026": {
+      "id": "sdd_grile_june_2026",
+      "displayName": "SDD Grile June 2026",
+      "shortName": "June 2026",
+      "icon": "ph-calendar-check",
+      "colorClass": "blue",
+      "dataFile": "sets/sdd_grile_june_2026.json",
+      "englishDataFile": "sets_en/sdd_grile_june_2026.json",
+      "chapters": null,
+      "presets": [
+        20,
+        30,
+        37,
         "all"
       ],
       "defaultCount": 30

@@ -35,6 +35,7 @@ C:\Users\fgghk\Downloads\sdd\test_SDD.html
 Current counts:
 
 - `sdd_test`: 74 questions
+- `sdd_grile_june_2026`: 37 questions
 - `fromForms`: 74 questions, including 14 questions with images
 - `grile1`: 47 questions
 - `grile2`: 44 questions

@@ -1,0 +1,940 @@
+[
+  {
+    "id": 1,
+    "question": "[Imagine neclară] Secvență de cod pentru parcurgere/afișare într-o structură de tip graf/coadă. Imaginea 1 este prea blurată pentru transcriere sigură; necesită verificare manuală dintr-o poză mai clară.",
+    "answers": [
+      {
+        "text": "Necesită verificare manuală dintr-o imagine mai clară",
+        "isCorrect": true
+      },
+      {
+        "text": "Parcurgere în lățime confirmată fără verificare",
+        "isCorrect": false
+      },
+      {
+        "text": "Eroare de compilare confirmată fără verificare",
+        "isCorrect": false
+      },
+      {
+        "text": "Răspunsul nu poate fi stabilit sigur din această imagine",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Pentru funcția C `struct Nod* insert(struct Nod* p, struct Student s)`, care dintre afirmații este falsă? Codul alocă un nod nou, copiază studentul în `nou->st`, leagă `nou->next = p` și returnează `nou`.",
+    "answers": [
+      {
+        "text": "Funcția nu generează erori de compilare și execuție",
+        "isCorrect": false
+      },
+      {
+        "text": "Funcția utilizează în mod corect tipurile de date Nod și Student",
+        "isCorrect": false
+      },
+      {
+        "text": "Funcția alocă memorie heap pentru stocarea unui nod din lista simplă",
+        "isCorrect": false
+      },
+      {
+        "text": "Funcția alocă memorie heap pentru cel puțin două noduri din lista simplă",
+        "isCorrect": true
+      },
+      {
+        "text": "Funcția initializează incorect câmpul `st` al nodului",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Drop-card: completează codul pentru un nod de arbore binar de căutare, inițializarea id-ului cu 101 și afișarea lui.",
+    "answers": [
+      {
+        "text": "Blank-urile corecte sunt: `struct Nod* stanga;`, `struct Nod* dreapta;`, `Nod* radacina = (Nod*)malloc(sizeof(Nod));`, `radacina->id = 101;`, `printf(\"%d\", radacina->id);`",
+        "isCorrect": true
+      },
+      {
+        "text": "Se folosește `int* stanga` și `int* dreapta`",
+        "isCorrect": false
+      },
+      {
+        "text": "Se afișează direct `id` fără obiect/nod",
+        "isCorrect": false
+      },
+      {
+        "text": "Nu este nevoie de alocare dinamică pentru nodul rădăcină",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Ce afișează codul: `int queue[5]; int front = 0; int rear = 0; queue[rear++] = 10; queue[rear++] = 20; printf(\"%d\", queue[front++]);`?",
+    "answers": [
+      {
+        "text": "20",
+        "isCorrect": false
+      },
+      {
+        "text": "10",
+        "isCorrect": true
+      },
+      {
+        "text": "5",
+        "isCorrect": false
+      },
+      {
+        "text": "30",
+        "isCorrect": false
+      },
+      {
+        "text": "11",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Care declarație este o alocare statică pe stivă pentru un vector cu 10 elemente de tip `int`?",
+    "answers": [
+      {
+        "text": "`int* v = malloc(10 * sizeof(int));`",
+        "isCorrect": false
+      },
+      {
+        "text": "`int v = {10};`",
+        "isCorrect": false
+      },
+      {
+        "text": "`int* v = calloc(10, sizeof(int));`",
+        "isCorrect": false
+      },
+      {
+        "text": "`int v[] = malloc(10);`",
+        "isCorrect": false
+      },
+      {
+        "text": "`int v[10];`",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Ce realizează codul `int v[1000]; for (int i = 0; i < 1000; i++) { v[i] = i % 10; }`?",
+    "answers": [
+      {
+        "text": "Inițializează toate elementele vectorului cu 0",
+        "isCorrect": false
+      },
+      {
+        "text": "Creează un vector dinamic pe heap",
+        "isCorrect": false
+      },
+      {
+        "text": "Inițializează vectorul cu valori de la 1 la 10 repetate",
+        "isCorrect": false
+      },
+      {
+        "text": "Inițializează vectorul cu valori de la 0 la 9 repetate ciclic",
+        "isCorrect": true
+      },
+      {
+        "text": "Sortează vectorul crescător",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Drop-card: completează codul astfel încât să se declare un vector static pentru 3 laptopuri, să se seteze prețul celui de-al doilea laptop la 4200 și să se afișeze acel preț.",
+    "answers": [
+      {
+        "text": "Blank-urile corecte sunt: `3`, `1`, `1`, `pret`",
+        "isCorrect": true
+      },
+      {
+        "text": "Blank-urile corecte sunt: `2`, `0`, `0`, `model`",
+        "isCorrect": false
+      },
+      {
+        "text": "Blank-urile corecte sunt: `4`, `2`, `2`, `pret`",
+        "isCorrect": false
+      },
+      {
+        "text": "Trebuie folosit `malloc`, nu vector static",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Care este rolul câmpului `next` într-un nod al unei liste simplu înlănțuite?",
+    "answers": [
+      {
+        "text": "Stochează adresa următorului nod",
+        "isCorrect": true
+      },
+      {
+        "text": "Stochează poziția nodului în listă",
+        "isCorrect": false
+      },
+      {
+        "text": "Stochează dimensiunea listei",
+        "isCorrect": false
+      },
+      {
+        "text": "Stochează adresa nodului părinte",
+        "isCorrect": false
+      },
+      {
+        "text": "Stochează adresa nodului precedent",
+        "isCorrect": false
+      },
+      {
+        "text": "Stochează adresa nodului curent",
+        "isCorrect": false
+      },
+      {
+        "text": "Stochează ultimul element din listă",
+        "isCorrect": false
+      },
+      {
+        "text": "Stochează următoarea listă",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Pentru tabela de dispersie implementată cu linear probing, funcția parcurge tabela și compară `studName` cu `ht[i].name`. Care afirmație este adevărată?",
+    "answers": [
+      {
+        "text": "Funcția identifică toate elementele de tip Student din tabelă",
+        "isCorrect": false
+      },
+      {
+        "text": "Funcția implementează incorect căutarea deoarece caută un pointer Student",
+        "isCorrect": false
+      },
+      {
+        "text": "Parametrii funcției sunt declarați eronat față de modul de utilizare",
+        "isCorrect": false
+      },
+      {
+        "text": "Funcția caută corect `studName` dacă acesta nu este cheie pentru tabela de dispersie",
+        "isCorrect": false
+      },
+      {
+        "text": "Funcția implementează corect operația de căutare pentru `studName` dacă acesta este cheie pentru tabela de dispersie",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Care sunt metodele de traversare a arborilor binari de căutare?",
+    "answers": [
+      {
+        "text": "Pe niveluri",
+        "isCorrect": true
+      },
+      {
+        "text": "Inordine",
+        "isCorrect": true
+      },
+      {
+        "text": "Postordine",
+        "isCorrect": true
+      },
+      {
+        "text": "Preordine",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Într-un MaxHeap cu rădăcina 90 și copii 70 și 50, după două extrageri succesive ale elementului maxim și reheapificare, ce valoare ajunge la rădăcină?",
+    "answers": [
+      {
+        "text": "90",
+        "isCorrect": false
+      },
+      {
+        "text": "70",
+        "isCorrect": false
+      },
+      {
+        "text": "50",
+        "isCorrect": true
+      },
+      {
+        "text": "40",
+        "isCorrect": false
+      },
+      {
+        "text": "30",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Drop-card: completează funcția de inserare într-un Arbore Binar de Căutare. În cazul cheii duplicate trebuie să nu insereze, iar în cazul nodului nou trebuie să returneze nodul alocat.",
+    "answers": [
+      {
+        "text": "Blank-urile corecte sunt: `return nodABC;` pentru cazul duplicat și `return nou;` pentru cazul nodului nou",
+        "isCorrect": true
+      },
+      {
+        "text": "Blank-urile corecte sunt: `free(nouABC);` și `free(nou);`",
+        "isCorrect": false
+      },
+      {
+        "text": "Blank-urile corecte sunt: `nodABC = NULL;` și `nou = NULL;`",
+        "isCorrect": false
+      },
+      {
+        "text": "Nu trebuie returnat niciun nod",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Drop-card: completează codul care declară static 5 studenți, setează media primului student la 9.5 și afișează media primului student.",
+    "answers": [
+      {
+        "text": "Blank-urile corecte sunt: `5`, `studenti`, `0`",
+        "isCorrect": true
+      },
+      {
+        "text": "Blank-urile corecte sunt: `4`, `struct`, `1`",
+        "isCorrect": false
+      },
+      {
+        "text": "Blank-urile corecte sunt: `2`, `student`, `medie`",
+        "isCorrect": false
+      },
+      {
+        "text": "Blank-urile corecte sunt: `studenti`, `5`, `9.5`",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Care afirmații sunt adevărate despre vectorii alocați static?",
+    "answers": [
+      {
+        "text": "Vectorul poate fi declarat global sau local",
+        "isCorrect": true
+      },
+      {
+        "text": "Alocarea statică necesită funcția `malloc`",
+        "isCorrect": false
+      },
+      {
+        "text": "Dimensiunea vectorului poate fi modificată în execuție",
+        "isCorrect": false
+      },
+      {
+        "text": "Dimensiunea vectorului este cunoscută la compilare",
+        "isCorrect": true
+      },
+      {
+        "text": "Vectorul este alocat pe heap",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Pentru declarația `float vector[7];`, care afirmații sunt corecte?",
+    "answers": [
+      {
+        "text": "Primul element este accesat prin `vector[1]`",
+        "isCorrect": false
+      },
+      {
+        "text": "Dimensiunea vectorului nu poate fi modificată în timpul execuției",
+        "isCorrect": true
+      },
+      {
+        "text": "Vectorul poate stoca 7 elemente de tip `float`",
+        "isCorrect": true
+      },
+      {
+        "text": "Vectorul poate stoca maxim 6 valori reale",
+        "isCorrect": false
+      },
+      {
+        "text": "Ultimul element valid este `vector[6]`",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Care afirmații sunt adevărate despre vectorii alocați static?",
+    "answers": [
+      {
+        "text": "Vectorul poate fi declarat global sau local",
+        "isCorrect": true
+      },
+      {
+        "text": "Alocarea statică necesită funcția `malloc`",
+        "isCorrect": false
+      },
+      {
+        "text": "Dimensiunea vectorului poate fi modificată în execuție",
+        "isCorrect": false
+      },
+      {
+        "text": "Dimensiunea vectorului este cunoscută la compilare",
+        "isCorrect": true
+      },
+      {
+        "text": "Vectorul este alocat pe heap",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Care este dezavantajul principal al listelor dublu-înlănțuite?",
+    "answers": [
+      {
+        "text": "Acces aleator direct",
+        "isCorrect": false
+      },
+      {
+        "text": "Adrese imprevizibile ale nodurilor",
+        "isCorrect": false
+      },
+      {
+        "text": "Traversare dificilă",
+        "isCorrect": false
+      },
+      {
+        "text": "Consum mai mare de memorie",
+        "isCorrect": true
+      },
+      {
+        "text": "Inserare lentă",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Care este dezavantajul principal al listelor dublu-înlănțuite?",
+    "answers": [
+      {
+        "text": "Acces aleator direct",
+        "isCorrect": false
+      },
+      {
+        "text": "Adrese imprevizibile ale nodurilor",
+        "isCorrect": false
+      },
+      {
+        "text": "Traversare dificilă",
+        "isCorrect": false
+      },
+      {
+        "text": "Consum mai mare de memorie",
+        "isCorrect": true
+      },
+      {
+        "text": "Inserare lentă",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Ce afișează programul în care `int v[] = {10, 20}; int* pv = v; f(v, sizeof(v)); printf(\"%d\", pv[0]);`, iar `f` incrementează elementele parcurse cu 1?",
+    "answers": [
+      {
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "text": "21",
+        "isCorrect": false
+      },
+      {
+        "text": "11",
+        "isCorrect": true
+      },
+      {
+        "text": "Eroare de compilare deoarece funcția `f` nu acceptă vector",
+        "isCorrect": false
+      },
+      {
+        "text": "Eroare de execuție deoarece pointerul `pv` nu accesează vectorul",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Într-un arbore binar de căutare, la inserare, cheia nouă este plasată unde?",
+    "answers": [
+      {
+        "text": "Oriunde în arbore",
+        "isCorrect": false
+      },
+      {
+        "text": "Printre nodurile duplicate",
+        "isCorrect": false
+      },
+      {
+        "text": "În stânga unui nod dacă cheia este mai mică",
+        "isCorrect": true
+      },
+      {
+        "text": "În dreapta unui nod dacă cheia este mai mare",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Care afirmații sunt adevărate cu privire la pointeri?",
+    "answers": [
+      {
+        "text": "Pot fi comparați",
+        "isCorrect": true
+      },
+      {
+        "text": "Sunt întotdeauna constanți",
+        "isCorrect": false
+      },
+      {
+        "text": "Se pot incrementa",
+        "isCorrect": true
+      },
+      {
+        "text": "Pot fi adunați direct",
+        "isCorrect": false
+      },
+      {
+        "text": "Pot avea valoarea nulă",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Proprietățile heap-urilor binare includ:",
+    "answers": [
+      {
+        "text": "Noduri complet sortate",
+        "isCorrect": false
+      },
+      {
+        "text": "Structura de arbore binar complet",
+        "isCorrect": true
+      },
+      {
+        "text": "Acces aleator eficient",
+        "isCorrect": false
+      },
+      {
+        "text": "Respectarea proprietății heap",
+        "isCorrect": true
+      },
+      {
+        "text": "Mereu implementate prin liste înlănțuite",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Care sunt avantajele oferite de implementarea mecanismului chaining pentru o tabelă de dispersie?",
+    "answers": [
+      {
+        "text": "Permite chei duplicate pentru mai multe seturi de date",
+        "isCorrect": false
+      },
+      {
+        "text": "Permite inserarea tuturor seturilor de date chiar dacă apar coliziuni",
+        "isCorrect": true
+      },
+      {
+        "text": "Eliminarea structurii de date este întotdeauna simplă",
+        "isCorrect": false
+      },
+      {
+        "text": "Evită complet supraîncărcarea seturilor de date",
+        "isCorrect": false
+      },
+      {
+        "text": "Vectorul suport utilizat are dimensiune fixă",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Selectați caracteristicile vectorilor alocați în mod static.",
+    "answers": [
+      {
+        "text": "Dimensiunea este cunoscută când sunt declarați",
+        "isCorrect": true
+      },
+      {
+        "text": "Sunt alocați pe stivă cu ajutorul funcției `malloc`",
+        "isCorrect": false
+      },
+      {
+        "text": "Dimensiunea vectorului poate fi stabilită la momentul execuției",
+        "isCorrect": false
+      },
+      {
+        "text": "Trebuie să fie eliberați cu `free()`",
+        "isCorrect": false
+      },
+      {
+        "text": "Pot fi redimensionați cu `realloc()`",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Pentru funcția `LD insert(LD ld, Student s)`, care folosește `malloc(sizeof(NodD*))` pentru un nod de listă dublă, care afirmație este adevărată?",
+    "answers": [
+      {
+        "text": "Funcția generează erori de compilare",
+        "isCorrect": false
+      },
+      {
+        "text": "Funcția alocă mai multă memorie decât este necesar",
+        "isCorrect": false
+      },
+      {
+        "text": "Funcția inserează cu succes un nod la începutul listei duble",
+        "isCorrect": false
+      },
+      {
+        "text": "Funcția nu alocă suficient spațiu heap pentru nodul din lista dublă",
+        "isCorrect": true
+      },
+      {
+        "text": "Funcția inserează corect la sfârșitul listei duble",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Ce se transmite unei funcții când un vector este transmis ca parametru în C?",
+    "answers": [
+      {
+        "text": "O copie completă a vectorului",
+        "isCorrect": false
+      },
+      {
+        "text": "Adresa primului element al vectorului",
+        "isCorrect": true
+      },
+      {
+        "text": "Dimensiunea vectorului automat",
+        "isCorrect": false
+      },
+      {
+        "text": "Ultimul element al vectorului",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Ce afișează secvența cu două noduri `n1` și `n2`, unde `n1.next = &n2`, `n1.valoare = 10`, `n2.valoare = 20`, și se execută `printf(\"%d\", n1.next->valoare);`?",
+    "answers": [
+      {
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "text": "Adresa lui n2",
+        "isCorrect": false
+      },
+      {
+        "text": "20",
+        "isCorrect": true
+      },
+      {
+        "text": "Eroare de compilare",
+        "isCorrect": false
+      },
+      {
+        "text": "NULL",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Pentru funcția hash `int hash(char* s) { return s[0] % 10; }`, care afirmație este corectă?",
+    "answers": [
+      {
+        "text": "Se consideră suma tuturor codurilor ASCII din string",
+        "isCorrect": false
+      },
+      {
+        "text": "Funcția hash se apelează recursiv",
+        "isCorrect": false
+      },
+      {
+        "text": "Se aplică operația modulo 255",
+        "isCorrect": false
+      },
+      {
+        "text": "Se consideră codul ASCII al primului caracter din string",
+        "isCorrect": true
+      },
+      {
+        "text": "Se ignoră literele mici",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Care este scopul principal al unui min-heap?",
+    "answers": [
+      {
+        "text": "Căutare rapidă după orice element",
+        "isCorrect": false
+      },
+      {
+        "text": "Acces rapid la cel mai mare element",
+        "isCorrect": false
+      },
+      {
+        "text": "Acces rapid la cel mai mic element",
+        "isCorrect": true
+      },
+      {
+        "text": "Păstrarea elementelor complet sortate",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Pentru funcția recursivă de căutare într-un arbore binar de căutare, care afirmații sunt corecte?",
+    "answers": [
+      {
+        "text": "Implementează o căutare binară într-un arbore binar de căutare",
+        "isCorrect": true
+      },
+      {
+        "text": "Alocă dinamic noduri noi",
+        "isCorrect": false
+      },
+      {
+        "text": "Returnează 1 dacă valoarea căutată este găsită",
+        "isCorrect": true
+      },
+      {
+        "text": "Este recursivă",
+        "isCorrect": true
+      },
+      {
+        "text": "Returnează nodul cu valoare maximă",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Pentru secvența care alocă `Nod* cap = malloc(sizeof(Nod));`, setează `cap->valoare = 100`, `cap->next = NULL`, apoi execută `free(cap)`, care afirmații sunt corecte?",
+    "answers": [
+      {
+        "text": "Este creată o listă fără niciun nod",
+        "isCorrect": false
+      },
+      {
+        "text": "Lista conține definitiv un singur nod după terminarea programului",
+        "isCorrect": false
+      },
+      {
+        "text": "Nodul este alocat dinamic",
+        "isCorrect": true
+      },
+      {
+        "text": "Este realizat un shallow copy și apare dangling pointer",
+        "isCorrect": false
+      },
+      {
+        "text": "Spațiul ocupat de nod este eliberat în mod corect",
+        "isCorrect": true
+      },
+      {
+        "text": "Codul lasă memory leaks",
+        "isCorrect": false
+      },
+      {
+        "text": "`cap->next` indică spre el însuși",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "question": "[Imagine neclară] Întrebare cu secvență de cod C; fotografia este prea blurată pentru transcriere sigură.",
+    "answers": [
+      {
+        "text": "Necesită verificare manuală dintr-o poză mai clară",
+        "isCorrect": true
+      },
+      {
+        "text": "Răspuns extras sigur din imagine",
+        "isCorrect": false
+      },
+      {
+        "text": "Toate opțiunile sunt lizibile",
+        "isCorrect": false
+      },
+      {
+        "text": "Nu există cod în imagine",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Drop-card: completează liniile lipsă astfel încât parcurgerea Breadth-First Search să fie corectă.",
+    "answers": [
+      {
+        "text": "Blank-urile corecte sunt: `out[k++] = varfe;` și `queue = put(queue, j + 1);`",
+        "isCorrect": true
+      },
+      {
+        "text": "Blank-urile corecte sunt: `out[k++] = varf;` și `queue = get(queue, &varfe);`",
+        "isCorrect": false
+      },
+      {
+        "text": "Blank-urile corecte sunt: `queue = put(queue, varf_start);` și `out[k++] = varfe + 1;`",
+        "isCorrect": false
+      },
+      {
+        "text": "Nu este necesară coada în BFS",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Selectați caracteristicile specifice vectorilor alocați în mod dinamic.",
+    "answers": [
+      {
+        "text": "Elementele vor fi accesate prin operatorul index `[]`",
+        "isCorrect": true
+      },
+      {
+        "text": "Spațiul este alocat pe stivă cu `malloc()`",
+        "isCorrect": false
+      },
+      {
+        "text": "Spațiul este alocat la momentul compilării",
+        "isCorrect": false
+      },
+      {
+        "text": "Memoria alocată trebuie eliberată la final cu `free()`",
+        "isCorrect": true
+      },
+      {
+        "text": "Dimensiunea vectorului alocat poate fi stabilită la momentul execuției",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Pentru funcția `delete(struct Nod** p)` apelată repetat într-un `while (prim != NULL)` pentru ștergerea unei liste simple de studenți, ce afirmație este corectă?",
+    "answers": [
+      {
+        "text": "Doar primul nod este eliminat, iar celelalte noduri nu mai pot fi șterse",
+        "isCorrect": false
+      },
+      {
+        "text": "Toate nodurile sunt șterse, dar dezalocarea memoriei heap nu este completă deoarece informațiile alocate dinamic din Student nu sunt eliberate",
+        "isCorrect": true
+      },
+      {
+        "text": "Secvența conține apeluri necorecte către funcția `delete`",
+        "isCorrect": false
+      },
+      {
+        "text": "Codul generează erori de compilare",
+        "isCorrect": false
+      },
+      {
+        "text": "Lista este ștearsă complet și corect, fără memory leaks",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Pentru `float valori[10];`, care expresii referă corect al patrulea element?",
+    "answers": [
+      {
+        "text": "`3[valori]`",
+        "isCorrect": false
+      },
+      {
+        "text": "`valori[3]`",
+        "isCorrect": true
+      },
+      {
+        "text": "`valori[4]`",
+        "isCorrect": false
+      },
+      {
+        "text": "`*(valori*3)`",
+        "isCorrect": false
+      },
+      {
+        "text": "`*(valori+3)`",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Care secvențe verifică dacă o listă simplă înlănțuită nu conține elemente, folosind tipurile `typedef struct _Node Node; typedef struct _Node* PNode;`?",
+    "answers": [
+      {
+        "text": "`Node head; if (head == NULL);`",
+        "isCorrect": false
+      },
+      {
+        "text": "`Node head; if (sizeof(head) == 0);`",
+        "isCorrect": false
+      },
+      {
+        "text": "`Node head; if (!head->info);`",
+        "isCorrect": false
+      },
+      {
+        "text": "`PNode head; if (head == NULL);`",
+        "isCorrect": true
+      },
+      {
+        "text": "`Node* head; if (head == 0);`",
+        "isCorrect": true
+      }
+    ]
+  }
+]
